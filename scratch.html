@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Clubhouse Notebook: A Golf Page Built From Scratch</title>
+  <link rel="stylesheet" href="css/scratch.css">
+</head>
+<body>
+
+  <div class="site-header" id="top">
+    <h1>The Clubhouse Notebook</h1>
+    <p>Notes on golf: how to play a hole, a little history, and a few things worth watching.</p>
+    <p>
+      <a href="index.html">&larr; Professional Site</a>
+      <a href="resume.html">Résumé</a>
+      <a href="app.html">Play Fairway Frenzy &rarr;</a>
+    </p>
+  </div>
+
+  <div class="page">
+
+    <!-- Table of contents: on-page anchors -->
+    <div class="toc">
+      <h2>On This Page</h2>
+      <ol>
+        <li><a href="#how-to-play">How to Play a Hole</a></li>
+        <li><a href="#history">A Little History</a></li>
+        <li><a href="#video">Watch: Swing Basics</a></li>
+        <li><a href="#majors">Data: Who Has Won the Most Majors?</a></li>
+        <li><a href="#game">Play My Golf Game</a></li>
+      </ol>
+    </div>
+
+    <!-- Unordered lists nested inside an ordered list -->
+    <div class="card" id="how-to-play">
+      <h2>How to Play a Hole</h2>
+      <p>Every hole has a <span class="term">par</span>: the number of strokes a good player should need. Here is how a typical par 4 goes:</p>
+      <ol class="steps">
+        <li><strong>Tee shot</strong>
+          <ul>
+            <li>Pick a target on the fairway, not just "far."</li>
+            <li>Usually a driver or fairway wood.</li>
+          </ul>
+        </li>
+        <li><strong>Approach shot</strong>
+          <ul>
+            <li>Choose an iron based on the distance to the pin.</li>
+            <li>Check the wind before you swing.</li>
+          </ul>
+        </li>
+        <li><strong>On the green</strong>
+          <ul>
+            <li>Read the slope from behind the ball.</li>
+            <li>Two putts means you made par.</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="back-top"><a href="#top">&uarr; Back to top</a></p>
+    </div>
+
+    <!-- Images -->
+    <div class="card" id="history">
+      <h2>A Little History</h2>
+      <p>Golf started on the links of <span class="term">Scotland</span> in the 1400s. By 1764 the Old Course at St Andrews had settled on <strong>18 holes</strong>, and that became the standard round. In the early 1900s the game spread quickly, and courses began showing up on postcards like the one below.</p>
+      <img src="images/silloth-1913.jpg" alt="Sepia postcard of men putting on the 18th green at Silloth Golf Course, 1913">
+      <p class="caption">18th green, Silloth Golf Course, 1913 (public domain postcard).</p>
+      <div class="gallery">
+        <div>
+          <img src="images/links-course.jpg" alt="A yellow flag on a links green at Royal Lytham and St Annes">
+          <p class="caption">Royal Lytham &amp; St Annes. Photo: Wojciech Migda, CC BY-SA 3.0.</p>
+        </div>
+        <div>
+          <img src="images/golfers-dc.jpg" alt="Golfers on a green with the Washington Monument behind them">
+          <p class="caption">East Potomac Golf Links, D.C. Photo: G. Edward Johnson, CC BY 4.0.</p>
+        </div>
+        <div>
+          <img src="images/hero-green.jpg" alt="Vintage postcard of the 9th green at Norway Country Club, Maine">
+          <p class="caption">Norway Country Club, Maine. Tichnor Brothers postcard (public domain).</p>
+        </div>
+      </div>
+      <p class="back-top"><a href="#top">&uarr; Back to top</a></p>
+    </div>
+
+    <!-- Embedded YouTube video -->
+    <div class="card" id="video">
+      <h2>Watch: Swing Basics</h2>
+      <p>New to golf? This short lesson from <em>GOLF.com</em> explains the swing in five steps.</p>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/Txjm1TjageQ"
+                title="How to swing a golf club: 5 steps for beginners"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+      </div>
+      <p class="back-top"><a href="#top">&uarr; Back to top</a></p>
+    </div>
+
+    <!-- Live, interactive Tableau visualization -->
+    <div class="card" id="majors">
+      <h2>Data: Who Has Won the Most Majors?</h2>
+      <p>Men's golf has four majors: the Masters, the PGA Championship, the U.S. Open, and The Open. Hover over the bars in this interactive Tableau chart by Phil Simon to see details.</p>
+      <tableau-viz src="https://public.tableau.com/views/MensGolfWhosWontheMostMajors_15637319630720/MensGolfMajorsWinners"
+                   toolbar="bottom" hide-tabs width="100%" height="720"></tableau-viz>
+      <p class="caption">Source: <a href="https://public.tableau.com/app/profile/philsimonasu/viz/MensGolfWhosWontheMostMajors_15637319630720/MensGolfMajorsWinners" target="_blank" rel="noopener">Tableau Public</a></p>
+      <p class="back-top"><a href="#top">&uarr; Back to top</a></p>
+    </div>
+
+    <!-- Link to the AI-built app -->
+    <div class="card" id="game">
+      <h2>Play My Golf Game</h2>
+      <p>I worked with AI to build <strong>Fairway Frenzy</strong>, a six-hole golf game for the browser. Choose a club, pull back to aim, and play through wind, bunkers, water, and trees.</p>
+      <p><a class="button" href="app.html">Tee Off &rarr;</a></p>
+    </div>
+
+  </div>
+
+  <div class="site-footer">
+    Made from a blank HTML file by William Theurer ·
+    <a href="index.html">Professional site</a> ·
+    <a href="#top">Back to top</a>
+  </div>
+
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</body>
+</html>
